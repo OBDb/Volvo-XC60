@@ -1,0 +1,5 @@
+command_id: D016.1EC64E80.22DA34|ta=32,fc=1,c=1D,f=2018-
+test_cases:
+- expected_values:
+    XC60_GEAR_RAT_ACT: 1.51841
+  response: 1EC64E800562DA34184F

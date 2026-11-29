@@ -1,0 +1,7 @@
+command_id: D018.1F002E80.22D906|ta=01,fc=1,c=1D,f=2018-
+test_cases:
+- expected_values:
+    XC60_ODO_LAST_SERVICE: 92738
+  response: |-
+    1F002E80100C62D906016A42
+    1F002E8021086B60E107C500
