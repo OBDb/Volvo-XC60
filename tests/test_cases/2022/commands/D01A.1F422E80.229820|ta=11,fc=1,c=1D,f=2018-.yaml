@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     XC60_EVAPORATOR_T_V_2: 3.2
   response: 1F422E8006629820013464
+- expected_values:
+    XC60_EVAPORATOR_T_V_2: 3.2
+  response: 1F422E8006629820017464

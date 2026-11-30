@@ -4,5 +4,5 @@ test_cases:
     ECT: 40
   response: 18DAF11003410550
 - expected_values:
-    ECT: 88
-  response: 18DAF11003410580
+    ECT: 89
+  response: 18DAF11003410581

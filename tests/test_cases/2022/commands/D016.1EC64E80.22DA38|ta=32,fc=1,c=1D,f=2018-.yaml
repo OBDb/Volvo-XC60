@@ -1,5 +1,8 @@
 command_id: D016.1EC64E80.22DA38|ta=32,fc=1,c=1D,f=2018-
 test_cases:
 - expected_values:
+    XC60_DRIVEN_SHFT_SPD: 0
+  response: 1EC64E800562DA380000
+- expected_values:
     XC60_DRIVEN_SHFT_SPD: 1099
   response: 1EC64E800562DA38044B
