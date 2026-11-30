@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     XC60_CLU_PMP_DUTY: 0
   response: 1EC70E800562D9200000
+- expected_values:
+    XC60_CLU_PMP_DUTY: 3
+  response: 1EC70E800562D920037A

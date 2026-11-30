@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     XC60_ODO: 98575
   response: 1EC64E800662DD0101810F
+- expected_values:
+    XC60_ODO: 98595
+  response: 1EC64E800662DD01018123
