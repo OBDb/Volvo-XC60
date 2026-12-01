@@ -1,0 +1,5 @@
+command_id: D016.1EC60E80.22033E|ta=30,fc=1,c=1D,f=2018-
+test_cases:
+- expected_values:
+    XC60_BOOST_AIR_P_AFTER: 125.87
+  response: 1EC60E800562033E312B
