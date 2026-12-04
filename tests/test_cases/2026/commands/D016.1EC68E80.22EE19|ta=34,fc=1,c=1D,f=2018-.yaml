@@ -1,0 +1,5 @@
+command_id: D016.1EC68E80.22EE19|ta=34,fc=1,c=1D,f=2018-
+test_cases:
+- expected_values:
+    XC60_OBC_T: 67
+  response: 1EC68E800462EE1943

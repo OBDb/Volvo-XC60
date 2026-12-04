@@ -1,0 +1,8 @@
+command_id: D016.1EC68E80.22EE17|ta=34,fc=1,c=1D,f=2018-
+test_cases:
+- expected_values:
+    XC60_DC_CHARGER_V: 360.5
+  response: 1EC68E800562EE170E15
+- expected_values:
+    XC60_DC_CHARGER_V: 360.8
+  response: 1EC68E800562EE170E18

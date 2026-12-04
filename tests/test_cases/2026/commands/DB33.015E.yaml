@@ -4,5 +4,20 @@ test_cases:
     FUEL_RATE: 0
   response: 18DAF11004415E0000
 - expected_values:
+    FUEL_RATE: 0.45
+  response: 18DAF11004415E0009
+- expected_values:
+    FUEL_RATE: 0.7
+  response: 18DAF11004415E000E
+- expected_values:
+    FUEL_RATE: 0.9
+  response: 18DAF11004415E0012
+- expected_values:
+    FUEL_RATE: 3.2
+  response: 18DAF11004415E0040
+- expected_values:
+    FUEL_RATE: 3.3
+  response: 18DAF11004415E0042
+- expected_values:
     FUEL_RATE: 6.65
   response: 18DAF11004415E0085

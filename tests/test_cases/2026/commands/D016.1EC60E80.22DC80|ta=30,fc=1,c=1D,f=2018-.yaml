@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     XC60_WASTEGATE_POS: 0
   response: 1EC60E800462DC8000
+- expected_values:
+    XC60_WASTEGATE_POS: 6.66667
+  response: 1EC60E800462DC8011

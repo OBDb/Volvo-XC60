@@ -4,5 +4,8 @@ test_cases:
     MAF: 0
   response: 18DAF1100441100000
 - expected_values:
+    MAF: 2.47
+  response: 18DAF11004411000F7
+- expected_values:
     MAF: 22.1
   response: 18DAF11004411008A2

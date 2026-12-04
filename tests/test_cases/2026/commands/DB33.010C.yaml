@@ -3,3 +3,30 @@ test_cases:
 - expected_values:
     RPM: 0
   response: 18DAF11004410C0000
+- expected_values:
+    RPM: 176.25
+  response: 18DAF11004410C02C1
+- expected_values:
+    RPM: 845
+  response: 18DAF11004410C0D34
+- expected_values:
+    RPM: 848.5
+  response: 18DAF11004410C0D42
+- expected_values:
+    RPM: 848.75
+  response: 18DAF11004410C0D43
+- expected_values:
+    RPM: 850.75
+  response: 18DAF11004410C0D4B
+- expected_values:
+    RPM: 852
+  response: 18DAF11004410C0D50
+- expected_values:
+    RPM: 854
+  response: 18DAF11004410C0D58
+- expected_values:
+    RPM: 1199.75
+  response: 18DAF11004410C12BF
+- expected_values:
+    RPM: 1200.5
+  response: 18DAF11004410C12C2

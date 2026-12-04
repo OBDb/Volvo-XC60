@@ -1,0 +1,8 @@
+command_id: D01A.1F422E80.229843|ta=11,fc=1,c=1D,f=2018-
+test_cases:
+- expected_values:
+    XC60_INTERIOR_T: 24
+  response: 1F422E800562984369DC
+- expected_values:
+    XC60_INTERIOR_T: 24
+  response: 1F422E800562984369FC
