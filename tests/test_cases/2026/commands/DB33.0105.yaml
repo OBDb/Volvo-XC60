@@ -4,6 +4,21 @@ test_cases:
     ECT: 22
   response: 18DAF1100341053E
 - expected_values:
+    ECT: 86
+  response: 18DAF1100341057E
+- expected_values:
+    ECT: 88
+  response: 18DAF11003410580
+- expected_values:
+    ECT: 90
+  response: 18DAF11003410582
+- expected_values:
+    ECT: 91
+  response: 18DAF11003410583
+- expected_values:
+    ECT: 92
+  response: 18DAF11003410584
+- expected_values:
     ECT: 93
   response: 18DAF11003410585
 - expected_values:

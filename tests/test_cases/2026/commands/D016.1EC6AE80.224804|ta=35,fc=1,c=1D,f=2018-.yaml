@@ -1,0 +1,8 @@
+command_id: D016.1EC6AE80.224804|ta=35,fc=1,c=1D,f=2018-
+test_cases:
+- expected_values:
+    XC60_HVBAT_INLET_ECT: -50
+  response: 1EC6AE800562480400BA
+- expected_values:
+    XC60_HVBAT_INLET_ECT: -50
+  response: 1EC6AE800562480400BC
