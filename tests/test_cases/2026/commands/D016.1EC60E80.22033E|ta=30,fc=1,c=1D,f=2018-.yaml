@@ -4,5 +4,8 @@ test_cases:
     XC60_BOOST_AIR_P_AFTER: 125.87
   response: 1EC60E800562033E312B
 - expected_values:
+    XC60_BOOST_AIR_P_AFTER: 127.98
+  response: 1EC60E800562033E31FE
+- expected_values:
     XC60_BOOST_AIR_P_AFTER: 134.63
   response: 1EC60E800562033E3497
