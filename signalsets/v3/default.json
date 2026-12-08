@@ -1236,6 +1236,30 @@
   "signals": [
     {"id": "XC60_WATER_T_MS_CAN", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Water temperature"}
   ]},
+{ "hdr": "D016", "rax": "1EC04E80", "pri": "1D", "tst": "02", "fcm1": true, "dbg": true, "cmd": {"22": "0303"}, "freq": 5,
+  "signals": [
+    {"id": "XC60_COMP_INLET_SENS_P",      "path": "Engine", "fmt": {           "len": 16, "max": 65.53,             "div": 1000,             "unit": "bars"    }, "name": "Compressor inlet sensor pressure"},
+    {"id": "XC60_COMP_INLET_SENS_T_D016", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 615,   "min": -40, "div": 100,  "add": -40, "unit": "celsius" }, "name": "Compressor inlet sensor temperature"}
+  ]},
+{ "hdr": "D016", "rax": "1EC04E80", "pri": "1D", "tst": "02", "fcm1": true, "dbg": true, "cmd": {"22": "0329"}, "freq": 5,
+  "signals": [
+    {"id": "XC60_COMP_OUTLET_SENS_P",      "path": "Engine", "fmt": {           "len": 16, "max": 65.53,             "div": 1000,             "unit": "bars"    }, "name": "Compressor outlet sensor pressure"},
+    {"id": "XC60_COMP_OUTLET_SENS_T_D016", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 615,   "min": -40, "div": 100,  "add": -40, "unit": "celsius" }, "name": "Compressor outlet sensor temperature"}
+  ]},
+{ "hdr": "D016", "rax": "1EC04E80", "pri": "1D", "tst": "02", "fcm1": true, "dbg": true, "cmd": {"22": "032B"}, "freq": 1,
+  "signals": [
+    {"id": "XC60_HIGH_V_CLT_HEATER_T",        "path": "Engine", "fmt": {           "len": 16, "max": 615, "min": -40, "div": 100, "add": -40, "unit": "celsius" }, "name": "High voltage coolant heater A, inlet temperature"},
+    {"id": "XC60_HIGH_V_CLT_HEATER_OUTLET_T", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 615, "min": -40, "div": 100, "add": -40, "unit": "celsius" }, "name": "High voltage coolant heater A, outlet temperature"}
+  ]},
+{ "hdr": "D016", "rax": "1EC04E80", "pri": "1D", "tst": "02", "fcm1": true, "dbg": true, "cmd": {"22": "032F"}, "freq": 0.25,
+  "signals": [
+    {"id": "XC60_AC_COMP_MODULE_SPD",  "path": "Movement", "fmt": {"bix": 16, "len": 8, "max": 12750, "mul": 50, "unit": "rpm"    }, "name": "Air conditioning compressor module a speed"},
+    {"id": "XC60_AC_COMP_MODULE_STAT", "path": "Engine",   "fmt": {"bix": 24, "len": 8, "max": 255,              "unit": "scalar" }, "name": "Air conditioning compressor module a status"}
+  ]},
+{ "hdr": "D016", "rax": "1EC04E80", "pri": "1D", "tst": "02", "fcm1": true, "dbg": true, "cmd": {"22": "0331"}, "freq": 1,
+  "signals": [
+    {"id": "XC60_AC_COMP_MODULE", "path": "Engine", "fmt": { "len": 8, "max": 127, "div": 2, "unit": "amps" }, "name": "Air conditioning compressor module A current"}
+  ]},
 { "hdr": "D016", "rax": "1EC60E80", "pri": "1D", "tst": "30", "fcm1": true, "cmd": {"22": "033E"}, "freq": 1, "filter": { "from": 2018 }, "dbgfilter": { "to": 2019, "years": [2021, 2023, 2024, 2025], "from": 2027 },
   "signals": [
     {"id": "XC60_BOOST_AIR_P_AFTER", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilopascal" }, "name": "Boost air pressure after turbocharger"}
@@ -1251,6 +1275,34 @@
 { "hdr": "D016", "rax": "1EC60E80", "pri": "1D", "tst": "30", "fcm1": true, "cmd": {"22": "DC80"}, "freq": 1, "filter": { "from": 2018 }, "dbgfilter": { "to": 2019, "years": [2021, 2023, 2024, 2025], "from": 2027 },
   "signals": [
     {"id": "XC60_WASTEGATE_POS", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Wastegate position"}
+  ]},
+{ "hdr": "D016", "rax": "1EC60E80", "pri": "1D", "tst": "30", "fcm1": true, "dbg": true, "cmd": {"22": "EE36"}, "freq": 5,
+  "signals": [
+    {"id": "XC60_COMP_INLET_SENS_T", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273.14, "unit": "celsius" }, "name": "Compressor inlet sensor temperature"}
+  ]},
+{ "hdr": "D016", "rax": "1EC60E80", "pri": "1D", "tst": "30", "fcm1": true, "dbg": true, "cmd": {"22": "EE38"}, "freq": 5,
+  "signals": [
+    {"id": "XC60_COMP_OUTLET_SENS_T", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273.14, "unit": "celsius" }, "name": "Compressor outlet sensor temperature"}
+  ]},
+{ "hdr": "D016", "rax": "1EC60E80", "pri": "1D", "tst": "30", "fcm1": true, "dbg": true, "cmd": {"22": "EE40"}, "freq": 5,
+  "signals": [
+    {"id": "XC60_WATER_COOLED_T", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273.14, "unit": "celsius" }, "name": "Water cooled condenser outlet sensor temperature"}
+  ]},
+{ "hdr": "D016", "rax": "1EC60E80", "pri": "1D", "tst": "30", "fcm1": true, "dbg": true, "cmd": {"22": "EE46"}, "freq": 5,
+  "signals": [
+    {"id": "XC60_EXTERNAL_T_SENS", "path": "Battery", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273.14, "unit": "celsius" }, "name": "External temperature sensor, HV battery cooling module"}
+  ]},
+{ "hdr": "D016", "rax": "1EC60E80", "pri": "1D", "tst": "30", "fcm1": true, "dbg": true, "cmd": {"22": "EE47"}, "freq": 5,
+  "signals": [
+    {"id": "XC60_OUTSIDE_HEAT_T", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273.14, "unit": "celsius" }, "name": "Outside heat exchanger outlet sensor temperature"}
+  ]},
+{ "hdr": "D016", "rax": "1EC60E80", "pri": "1D", "tst": "30", "fcm1": true, "dbg": true, "cmd": {"22": "EE48"}, "freq": 1,
+  "signals": [
+    {"id": "XC60_OUTSIDE_HEAT_P", "path": "Engine", "fmt": { "len": 32, "max": 2147483647, "min": -2147483648, "sign": true, "unit": "unknown" }, "name": "Outside heat exchanger outlet sensor pressure"}
+  ]},
+{ "hdr": "D016", "rax": "1EC60E80", "pri": "1D", "tst": "30", "fcm1": true, "dbg": true, "cmd": {"22": "EE62"}, "freq": 0.25,
+  "signals": [
+    {"id": "XC60_RADIATOR_COOLING_FAN_1", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "percent" }, "name": "Radiator cooling fan 1, requested speed"}
   ]},
 { "hdr": "D016", "rax": "1EC62E80", "pri": "1D", "tst": "31", "fcm1": true, "dbg": true, "cmd": {"22": "2B06"}, "freq": 0.25, "filter": { "from": 2018 },
   "signals": [
@@ -1383,6 +1435,18 @@
   "signals": [
     {"id": "XC60_HVBAT_OBC_FUSE_V", "path": "Battery", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "volts" }, "name": "High voltage battery, OBC fuse voltage"}
   ]},
+{ "hdr": "D016", "rax": "1EC6AE80", "pri": "1D", "tst": "35", "fcm1": true, "dbg": true, "cmd": {"22": "4857"}, "freq": 1,
+  "signals": [
+    {"id": "XC60_HVBAT_CONTACTOR_V", "path": "Battery", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "volts" }, "name": "High voltage battery contactor voltage"}
+  ]},
+{ "hdr": "D016", "rax": "1EC6AE80", "pri": "1D", "tst": "35", "fcm1": true, "dbg": true, "cmd": {"22": "4858"}, "freq": 1,
+  "signals": [
+    {"id": "XC60_HVBAT_V_IHFA_FUSE", "path": "Battery", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "volts" }, "name": "High voltage battery - voltage at IHFA fuse"}
+  ]},
+{ "hdr": "D016", "rax": "1EC6AE80", "pri": "1D", "tst": "35", "fcm1": true, "dbg": true, "cmd": {"22": "4859"}, "freq": 1,
+  "signals": [
+    {"id": "XC60_HVBAT_V_IEM_FUSE", "path": "Battery", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "volts" }, "name": "High voltage battery - voltage at IEM fuse"}
+  ]},
 { "hdr": "D016", "rax": "1EC6AE80", "pri": "1D", "tst": "35", "fcm1": true, "cmd": {"22": "4866"}, "freq": 5, "filter": { "from": 2018 }, "dbgfilter": { "to": 2019, "years": [2021, 2022, 2023, 2024, 2025], "from": 2027 },
   "signals": [
     {"id": "XC60_HVBAT_CLT_PMP_SPD", "path": "Battery", "fmt": { "len": 8, "max": 6120, "mul": 24, "unit": "rpm" }, "name": "High voltage battery, coolant pump speed, requested"}
@@ -1390,6 +1454,14 @@
 { "hdr": "D016", "rax": "1EC6AE80", "pri": "1D", "tst": "35", "fcm1": true, "cmd": {"22": "4867"}, "freq": 5, "filter": { "from": 2018 }, "dbgfilter": { "to": 2019, "years": [2021, 2022, 2023, 2024, 2025], "from": 2027 },
   "signals": [
     {"id": "XC60_HVBAT_CLT_PMP_SPD_ACT", "path": "Battery", "fmt": { "len": 8, "max": 6120, "mul": 24, "unit": "rpm" }, "name": "High voltage battery, coolant pump speed, actual"}
+  ]},
+{ "hdr": "D016", "rax": "1EC6AE80", "pri": "1D", "tst": "35", "fcm1": true, "dbg": true, "cmd": {"22": "489C"}, "freq": 1,
+  "signals": [
+    {"id": "XC60_CHG_POWER_LIM", "path": "Battery", "fmt": { "len": 24, "max": 4294, "mul": 4, "div": 15625, "unit": "kilowatts" }, "name": "Charge power limit"}
+  ]},
+{ "hdr": "D016", "rax": "1EC6AE80", "pri": "1D", "tst": "35", "fcm1": true, "dbg": true, "cmd": {"22": "489E"}, "freq": 1,
+  "signals": [
+    {"id": "XC60_DCHG_POWER_LIM", "path": "Battery", "fmt": { "len": 24, "max": 4294, "mul": 4, "div": 15625, "unit": "kilowatts" }, "name": "Discharge power limit"}
   ]},
 { "hdr": "D016", "rax": "1EC6AE80", "pri": "1D", "tst": "35", "fcm1": true, "cmd": {"22": "491B"}, "freq": 5, "filter": { "from": 2018 }, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
@@ -1399,6 +1471,59 @@
   "signals": [
     {"id": "XC60_HVBAT_MAX_T", "path": "Battery", "fmt": {"bix": 8, "len": 16, "max": 605, "min": -50, "div": 100, "add": -50, "unit": "celsius" }, "name": "High voltage battery, max temperature"}
   ]},
+{ "hdr": "D016", "rax": "1EC6AE80", "pri": "1D", "tst": "35", "fcm1": true, "dbg": true, "cmd": {"22": "496D"}, "freq": 1,
+  "signals": [
+    {"id": "XC60_HVBAT_ST_HEALTH", "path": "Battery", "fmt": { "len": 32, "max": 42949672, "div": 100, "unit": "percent" }, "name": "High voltage battery state of health"}
+  ]},
+{ "hdr": "D016", "rax": "1EC6AE80", "pri": "1D", "tst": "35", "fcm1": true, "dbg": true, "cmd": {"22": "497C"}, "freq": 1,
+  "signals": [
+    {"id": "XC60_HVBAT_CELL_VOLTAGES", "path": "Battery", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "volts" }, "name": "High voltage battery cell voltage sum"}
+  ]},
+{ "hdr": "D016", "rax": "1EC6AE80", "pri": "1D", "tst": "35", "fcm1": true, "dbg": true, "cmd": {"22": "498B"}, "freq": 1,
+  "signals": [
+    {"id": "XC60_FUSE_DC_CHG_V", "path": "Battery", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "volts" }, "name": "Fuse DC charging voltage"}
+  ]},
+{ "hdr": "D016", "rax": "1EC6AE80", "pri": "1D", "tst": "35", "fcm1": true, "dbg": true, "cmd": {"22": "4990"}, "freq": 1,
+  "signals": [
+    {"id": "XC60_HVBAT_CLT_OUTLET_T", "path": "Battery", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "celsius" }, "name": "High voltage battery coolant outlet temperature"}
+  ]},
+{ "hdr": "D016", "rax": "1EC6AE80", "pri": "1D", "tst": "35", "fcm1": true, "dbg": true, "cmd": {"22": "4A58"}, "freq": 1,
+  "signals": [
+    {"id": "XC60_HVBAT_NEGATIVE_V", "path": "Battery", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "volts" }, "name": "High voltage battery negative contactor voltage"}
+  ]},
+{ "hdr": "D016", "rax": "1EC6AE80", "pri": "1D", "tst": "35", "fcm1": true, "dbg": true, "cmd": {"22": "4A88"}, "freq": 1,
+  "signals": [
+    {"id": "XC60_ACT_POWER", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "kilowatts" }, "name": "Actual power"}
+  ]},
+{ "hdr": "D016", "rax": "1EC6AE80", "pri": "1D", "tst": "35", "fcm1": true, "dbg": true, "cmd": {"22": "F442"}, "freq": 5,
+  "signals": [
+    {"id": "XC60_ENG_CTRL_MODULE_SUP_V", "path": "Battery", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "volts" }, "name": "Control module supply voltage"}
+  ]},
+{ "hdr": "D016", "rax": "1EC6EE80", "pri": "1D", "tst": "37", "fcm1": true, "dbg": true, "cmd": {"22": "4A00"}, "freq": 5,
+  "signals": [
+    {"id": "XC60_ERAD_MOTOR_WINDING_T_1", "path": "Engine", "fmt": { "len": 32, "max": 214748364, "min": -214748364, "div": 10, "sign": true, "unit": "celsius" }, "name": "Electric rear axle drive motor winding temperature sensor 1"}
+  ]},
+{ "hdr": "D016", "rax": "1EC6EE80", "pri": "1D", "tst": "37", "fcm1": true, "dbg": true, "cmd": {"22": "4A01"}, "freq": 5,
+  "signals": [
+    {"id": "XC60_ERAD_MOTOR_WINDING_T_2", "path": "Engine", "fmt": { "len": 32, "max": 214748364, "min": -214748364, "div": 10, "sign": true, "unit": "celsius" }, "name": "Electric rear axle drive motor winding temperature sensor 2"}
+  ]},
+{ "hdr": "D016", "rax": "1EC6EE80", "pri": "1D", "tst": "37", "fcm1": true, "dbg": true, "cmd": {"22": "4A0E"}, "freq": 0.25,
+  "signals": [
+    {"id": "XC60_ERAD_MOTOR_SPD", "path": "Movement", "fmt": { "len": 32, "max": 214748364, "min": -214748364, "div": 10, "sign": true, "unit": "rpm" }, "name": "Electric rear axle drive motor speed"}
+  ]},
+{ "hdr": "D016", "rax": "1EC6EE80", "pri": "1D", "tst": "37", "fcm1": true, "dbg": true, "cmd": {"22": "985C"}, "freq": 1,
+  "signals": [
+    {"id": "XC60_HIGH_V_SYSTEM_V", "path": "Battery", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "volts" }, "name": "High voltage system voltage"}
+  ]},
+{ "hdr": "D016", "rax": "1EC6EE80", "pri": "1D", "tst": "37", "fcm1": true, "dbg": true, "cmd": {"22": "985E"}, "freq": 5,
+  "signals": [
+    {"id": "XC60_ELEC_DRIVETRAIN_ECT",     "path": "Engine", "fmt": {           "len": 32, "max": 2147483607, "min": -2147483688, "add": -40, "sign": true, "unit": "celsius" }, "name": "Electric drivetrain coolant temperature, IEM inlet"},
+    {"id": "XC60_ELEC_DRIVETRAIN_ECT_IEM", "path": "Engine", "fmt": {"bix": 32, "len": 32, "max": 2147483607, "min": -2147483688, "add": -40, "sign": true, "unit": "celsius" }, "name": "Electric drivetrain coolant temperature, IEM outlet"}
+  ]},
+{ "hdr": "D016", "rax": "1EC6EE80", "pri": "1D", "tst": "37", "fcm1": true, "dbg": true, "cmd": {"22": "9861"}, "freq": 1,
+  "signals": [
+    {"id": "XC60_HIGH_V_SYSTEM_16", "path": "Engine", "fmt": { "len": 16, "max": 3316, "min": -3236, "div": 10, "add": 40, "sign": true, "unit": "amps" }, "name": "High voltage system current"}
+  ]},
 { "hdr": "D016", "rax": "1EC6EE80", "pri": "1D", "tst": "37", "fcm1": true, "cmd": {"22": "EF12"}, "freq": 0.25, "filter": { "from": 2018 }, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "XC60_ERAD_CALC_TQ", "path": "Engine", "fmt": { "len": 16, "max": 253952, "min": -8188, "mul": 4, "add": -8188, "unit": "newtonMeters" }, "name": "Electric rear axle drive calculated torque"}
@@ -1406,6 +1531,10 @@
 { "hdr": "D016", "rax": "1EC6EE80", "pri": "1D", "tst": "37", "fcm1": true, "cmd": {"22": "EF13"}, "freq": 5, "filter": { "from": 2018 }, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "XC60_HIGH_V_SYSTEM", "path": "Engine", "fmt": { "len": 8, "max": 260, "min": -250, "mul": 2, "add": -250, "unit": "amps" }, "name": "High voltage system current"}
+  ]},
+{ "hdr": "D016", "rax": "1EC6EE80", "pri": "1D", "tst": "37", "fcm1": true, "dbg": true, "cmd": {"22": "F40D"}, "freq": 0.25,
+  "signals": [
+    {"id": "XC60_VSS", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
   ]},
 { "hdr": "D016", "rax": "1EC70E80", "pri": "1D", "tst": "38", "fcm1": true, "cmd": {"22": "1946"}, "freq": 1, "filter": { "from": 2018 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
@@ -1422,6 +1551,27 @@
 { "hdr": "D016", "rax": "1EC70E80", "pri": "1D", "tst": "38", "fcm1": true, "cmd": {"22": "DD01"}, "freq": 30, "filter": { "from": 2018 }, "dbgfilter": { "to": 2019, "years": [2021, 2023, 2024, 2025], "from": 2027 },
   "signals": [
     {"id": "XC60_DEM_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Total distance", "suggestedMetric": "odometer"}
+  ]},
+{ "hdr": "D016", "rax": "1ED24E80", "pri": "1D", "tst": "92", "fcm1": true, "dbg": true, "cmd": {"22": "49D4"}, "freq": 0.25,
+  "signals": [
+    {"id": "XC60_ELECTRICAL_FRONT", "path": "Engine", "fmt": { "len": 32, "max": 2147482623, "min": -2147484672, "add": -1024, "sign": true, "unit": "newtonMeters" }, "name": "Electric front axle drive torque"}
+  ]},
+{ "hdr": "D016", "rax": "1ED24E80", "pri": "1D", "tst": "92", "fcm1": true, "dbg": true, "cmd": {"22": "985C"}, "freq": 1,
+  "signals": [
+    {"id": "XC60_HIGH_V_SYSTEM_V_D016", "path": "Battery", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "volts" }, "name": "High voltage system voltage"}
+  ]},
+{ "hdr": "D016", "rax": "1ED24E80", "pri": "1D", "tst": "92", "fcm1": true, "dbg": true, "cmd": {"22": "985E"}, "freq": 5,
+  "signals": [
+    {"id": "XC60_ELEC_DRIVETRAIN_ECT_IHFA",        "path": "Engine", "fmt": {           "len": 32, "max": 2147483607, "min": -2147483688, "add": -40, "sign": true, "unit": "celsius" }, "name": "Electric drivetrain coolant temperature, IHFA inlet"},
+    {"id": "XC60_ELEC_DRIVETRAIN_ECT_IHFA_OUTLET", "path": "Engine", "fmt": {"bix": 32, "len": 32, "max": 2147483607, "min": -2147483688, "add": -40, "sign": true, "unit": "celsius" }, "name": "Electric drivetrain coolant temperature, IHFA outlet"}
+  ]},
+{ "hdr": "D016", "rax": "1ED24E80", "pri": "1D", "tst": "92", "fcm1": true, "dbg": true, "cmd": {"22": "9861"}, "freq": 1,
+  "signals": [
+    {"id": "XC60_HIGH_V_SYSTEM_CURRENT", "path": "Engine", "fmt": { "len": 16, "max": 3316, "min": -3236, "div": 10, "add": 40, "sign": true, "unit": "amps" }, "name": "High voltage system current"}
+  ]},
+{ "hdr": "D018", "rax": "1F002E80", "pri": "1D", "tst": "01", "fcm1": true, "dbg": true, "cmd": {"22": "61BB"}, "freq": 30,
+  "signals": [
+    {"id": "XC60_ODO_18", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer"}
   ]},
 { "hdr": "D018", "rax": "1F002E80", "pri": "1D", "tst": "01", "fcm1": true, "cmd": {"22": "D903"}, "freq": 30, "filter": { "from": 2018 }, "dbgfilter": { "to": 2019, "years": [2021, 2023, 2024, 2025], "from": 2027 },
   "signals": [
