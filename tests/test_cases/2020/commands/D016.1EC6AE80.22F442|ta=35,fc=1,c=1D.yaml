@@ -1,0 +1,17 @@
+command_id: D016.1EC6AE80.22F442|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC60_ENG_CTRL_MODULE_SUP_V: 14.155
+  response: 1EC6AE800562F442374B
+- expected_values:
+    XC60_ENG_CTRL_MODULE_SUP_V: 14.162
+  response: 1EC6AE800562F4423752
+- expected_values:
+    XC60_ENG_CTRL_MODULE_SUP_V: 14.17
+  response: 1EC6AE800562F442375A
+- expected_values:
+    XC60_ENG_CTRL_MODULE_SUP_V: 14.177
+  response: 1EC6AE800562F4423761
+- expected_values:
+    XC60_ENG_CTRL_MODULE_SUP_V: 14.2
+  response: 1EC6AE800562F4423778

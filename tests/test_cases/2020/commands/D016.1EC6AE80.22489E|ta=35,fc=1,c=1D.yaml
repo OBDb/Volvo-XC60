@@ -1,0 +1,20 @@
+command_id: D016.1EC6AE80.22489E|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC60_DCHG_POWER_LIM: 73.58106
+  response: 1EC6AE800762489E0462C2F0
+- expected_values:
+    XC60_DCHG_POWER_LIM: 73.74208
+  response: 1EC6AE800762489E04653740
+- expected_values:
+    XC60_DCHG_POWER_LIM: 73.79584
+  response: 1EC6AE800762489E046609B8
+- expected_values:
+    XC60_DCHG_POWER_LIM: 73.93075
+  response: 1EC6AE800762489E046818C8
+- expected_values:
+    XC60_DCHG_POWER_LIM: 74.05133
+  response: 1EC6AE800762489E0469EF78
+- expected_values:
+    XC60_DCHG_POWER_LIM: 74.09254
+  response: 1EC6AE800762489E046A90C0

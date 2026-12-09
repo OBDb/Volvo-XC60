@@ -1,0 +1,20 @@
+command_id: D016.1EC6AE80.224857|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC60_HVBAT_CONTACTOR_V: 296.5
+  response: 1EC6AE80056248570B95
+- expected_values:
+    XC60_HVBAT_CONTACTOR_V: 297.4
+  response: 1EC6AE80056248570B9E
+- expected_values:
+    XC60_HVBAT_CONTACTOR_V: 298.5
+  response: 1EC6AE80056248570BA9
+- expected_values:
+    XC60_HVBAT_CONTACTOR_V: 300.5
+  response: 1EC6AE80056248570BBD
+- expected_values:
+    XC60_HVBAT_CONTACTOR_V: 303.2
+  response: 1EC6AE80056248570BD8
+- expected_values:
+    XC60_HVBAT_CONTACTOR_V: 303.8
+  response: 1EC6AE80056248570BDE

@@ -1,0 +1,20 @@
+command_id: D016.1EC6AE80.224859|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC60_HVBAT_V_IEM_FUSE: 295.7
+  response: 1EC6AE80056248590B8D
+- expected_values:
+    XC60_HVBAT_V_IEM_FUSE: 296.4
+  response: 1EC6AE80056248590B94
+- expected_values:
+    XC60_HVBAT_V_IEM_FUSE: 299.6
+  response: 1EC6AE80056248590BB4
+- expected_values:
+    XC60_HVBAT_V_IEM_FUSE: 301
+  response: 1EC6AE80056248590BC2
+- expected_values:
+    XC60_HVBAT_V_IEM_FUSE: 303.3
+  response: 1EC6AE80056248590BD9
+- expected_values:
+    XC60_HVBAT_V_IEM_FUSE: 303.7
+  response: 1EC6AE80056248590BDD

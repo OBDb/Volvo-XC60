@@ -1,0 +1,20 @@
+command_id: D016.1EC6AE80.22497C|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC60_HVBAT_CELL_VOLTAGES: 363.65
+  response: 1EC6AE800562497C8E0D
+- expected_values:
+    XC60_HVBAT_CELL_VOLTAGES: 365.31
+  response: 1EC6AE800562497C8EB3
+- expected_values:
+    XC60_HVBAT_CELL_VOLTAGES: 367.07
+  response: 1EC6AE800562497C8F63
+- expected_values:
+    XC60_HVBAT_CELL_VOLTAGES: 368.91
+  response: 1EC6AE800562497C901B
+- expected_values:
+    XC60_HVBAT_CELL_VOLTAGES: 370.59
+  response: 1EC6AE800562497C90C3
+- expected_values:
+    XC60_HVBAT_CELL_VOLTAGES: 373.09
+  response: 1EC6AE800562497C91BD
