@@ -1,0 +1,14 @@
+command_id: D016.1EC6AE80.22489C|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC60_CHG_POWER_LIM: 0
+  response: 1EC6AE800762489C00000000
+- expected_values:
+    XC60_CHG_POWER_LIM: 4.64614
+  response: 1EC6AE800762489C0046E5FF
+- expected_values:
+    XC60_CHG_POWER_LIM: 7.66592
+  response: 1EC6AE800762489C0074F9CF
+- expected_values:
+    XC60_CHG_POWER_LIM: 9.88646
+  response: 1EC6AE800762489C0096DBA0

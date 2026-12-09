@@ -1,0 +1,8 @@
+command_id: D018.1F002E80.2261BB|ta=01,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC60_ODO_18: 99337
+  response: 1F002E80066261BB018409
+- expected_values:
+    XC60_ODO_18: 99339
+  response: 1F002E80066261BB01840B

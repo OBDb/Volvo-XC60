@@ -1,0 +1,20 @@
+command_id: D016.1EC6AE80.224858|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC60_HVBAT_V_IHFA_FUSE: 296.7
+  response: 1EC6AE80056248580B97
+- expected_values:
+    XC60_HVBAT_V_IHFA_FUSE: 296.9
+  response: 1EC6AE80056248580B99
+- expected_values:
+    XC60_HVBAT_V_IHFA_FUSE: 297.3
+  response: 1EC6AE80056248580B9D
+- expected_values:
+    XC60_HVBAT_V_IHFA_FUSE: 300.2
+  response: 1EC6AE80056248580BBA
+- expected_values:
+    XC60_HVBAT_V_IHFA_FUSE: 303.1
+  response: 1EC6AE80056248580BD7
+- expected_values:
+    XC60_HVBAT_V_IHFA_FUSE: 303.4
+  response: 1EC6AE80056248580BDA
