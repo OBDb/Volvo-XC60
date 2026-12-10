@@ -18,3 +18,15 @@ test_cases:
 - expected_values:
     XC60_DCHG_POWER_LIM: 74.09254
   response: 1EC6AE800762489E046A90C0
+- expected_values:
+    XC60_DCHG_POWER_LIM: 78.64934
+  response: 1EC6AE800762489E04B01890
+- expected_values:
+    XC60_DCHG_POWER_LIM: 78.73485
+  response: 1EC6AE800762489E04B166C8
+- expected_values:
+    XC60_DCHG_POWER_LIM: 78.82573
+  response: 1EC6AE800762489E04B2C968
+- expected_values:
+    XC60_DCHG_POWER_LIM: 78.99955
+  response: 1EC6AE800762489E04B57038

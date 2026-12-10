@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     XC60_HVBAT_ST_HEALTH: 87.52
   response: 1EC6AE800762496D00002230
+- expected_values:
+    XC60_HVBAT_ST_HEALTH: 87.61
+  response: 1EC6AE800762496D00002239
