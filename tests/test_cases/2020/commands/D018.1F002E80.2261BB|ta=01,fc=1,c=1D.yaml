@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     XC60_ODO_18: 99339
   response: 1F002E80066261BB01840B
+- expected_values:
+    XC60_ODO_18: 99407
+  response: 1F002E80066261BB01844F
+- expected_values:
+    XC60_ODO_18: 99408
+  response: 1F002E80066261BB018450
