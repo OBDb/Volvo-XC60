@@ -4,11 +4,11 @@ test_cases:
     XC60_HVBAT_V: 322.03
   response: 1EC6AE80056248037DCB
 - expected_values:
-    XC60_HVBAT_V: 373.69
-  response: 1EC6AE800562480391F9
+    XC60_HVBAT_V: 340.52
+  response: 1EC6AE80056248038504
 - expected_values:
-    XC60_HVBAT_V: 373.81
-  response: 1EC6AE80056248039205
+    XC60_HVBAT_V: 342.99
+  response: 1EC6AE800562480385FB
 - expected_values:
     XC60_HVBAT_V: 388.12
   response: 1EC6AE8005624803979C
