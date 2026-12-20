@@ -1,0 +1,5 @@
+command_id: D016.1EC6AE80.224803|ta=35,fc=1,c=1D,f=2018-
+test_cases:
+- expected_values:
+    XC60_HVBAT_V: 378.13
+  response: 1EC6AE800562480393B5

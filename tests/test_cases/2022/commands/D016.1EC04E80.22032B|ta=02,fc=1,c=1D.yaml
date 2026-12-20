@@ -1,0 +1,6 @@
+command_id: D016.1EC04E80.22032B|ta=02,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC60_HIGH_V_CLT_HEATER_OUTLET_T: 0
+    XC60_HIGH_V_CLT_HEATER_T: 0
+  response: 1EC04E800762032B0FA00FA0
