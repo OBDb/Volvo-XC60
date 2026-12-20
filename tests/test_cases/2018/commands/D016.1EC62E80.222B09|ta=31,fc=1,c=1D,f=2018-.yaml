@@ -1,0 +1,5 @@
+command_id: D016.1EC62E80.222B09|ta=31,fc=1,c=1D,f=2018-
+test_cases:
+- expected_values:
+    XC60_RR_WHL_SPD: 0
+  response: 1EC62E8004622B0900

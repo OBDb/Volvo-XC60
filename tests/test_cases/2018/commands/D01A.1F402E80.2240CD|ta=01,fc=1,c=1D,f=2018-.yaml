@@ -1,0 +1,14 @@
+command_id: D01A.1F402E80.2240CD|ta=01,fc=1,c=1D,f=2018-
+test_cases:
+- expected_values:
+    XC60_BAT_V: 12.175
+  response: 1F402E80056240CD011F
+- expected_values:
+    XC60_BAT_V: 14.95
+  response: 1F402E80056240CD018E
+- expected_values:
+    XC60_BAT_V: 14.975
+  response: 1F402E80056240CD018F
+- expected_values:
+    XC60_BAT_V: 15
+  response: 1F402E80056240CD0190
