@@ -1,0 +1,26 @@
+command_id: D01A.1F402E80.224090|ta=01,fc=1,c=1D,f=2018-
+test_cases:
+- expected_values:
+    XC60_BAT_CURRENT: 0.0625
+  response: 1F402E80056240902001
+- expected_values:
+    XC60_BAT_CURRENT: 3.6875
+  response: 1F402E8005624090203B
+- expected_values:
+    XC60_BAT_CURRENT: 4.0625
+  response: 1F402E80056240902041
+- expected_values:
+    XC60_BAT_CURRENT: 4.75
+  response: 1F402E8005624090204C
+- expected_values:
+    XC60_BAT_CURRENT: 5.375
+  response: 1F402E80056240902056
+- expected_values:
+    XC60_BAT_CURRENT: 6.25
+  response: 1F402E80056240902064
+- expected_values:
+    XC60_BAT_CURRENT: 7.6875
+  response: 1F402E8005624090207B
+- expected_values:
+    XC60_BAT_CURRENT: 11
+  response: 1F402E800562409020B0
