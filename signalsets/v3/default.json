@@ -1236,12 +1236,12 @@
   "signals": [
     {"id": "XC60_WATER_T_MS_CAN", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Water temperature"}
   ]},
-{ "hdr": "D016", "rax": "1EC04E80", "pri": "1D", "tst": "02", "fcm1": true, "cmd": {"22": "0303"}, "freq": 5, "dbgfilter": { "to": 2021, "from": 2023 },
+{ "hdr": "D016", "rax": "1EC04E80", "pri": "1D", "tst": "02", "fcm1": true, "cmd": {"22": "0303"}, "freq": 5, "dbgfilter": { "to": 2021, "years": [2023, 2024, 2025], "from": 2027 },
   "signals": [
     {"id": "XC60_COMP_INLET_SENS_P",      "path": "Engine", "fmt": {           "len": 16, "max": 65.53,             "div": 1000,             "unit": "bars"    }, "name": "Compressor inlet sensor pressure"},
     {"id": "XC60_COMP_INLET_SENS_T_D016", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 615,   "min": -40, "div": 100,  "add": -40, "unit": "celsius" }, "name": "Compressor inlet sensor temperature"}
   ]},
-{ "hdr": "D016", "rax": "1EC04E80", "pri": "1D", "tst": "02", "fcm1": true, "cmd": {"22": "0329"}, "freq": 5, "dbgfilter": { "to": 2021, "from": 2023 },
+{ "hdr": "D016", "rax": "1EC04E80", "pri": "1D", "tst": "02", "fcm1": true, "cmd": {"22": "0329"}, "freq": 5, "dbgfilter": { "to": 2021, "years": [2023, 2024, 2025], "from": 2027 },
   "signals": [
     {"id": "XC60_COMP_OUTLET_SENS_P",      "path": "Engine", "fmt": {           "len": 16, "max": 65.53,             "div": 1000,             "unit": "bars"    }, "name": "Compressor outlet sensor pressure"},
     {"id": "XC60_COMP_OUTLET_SENS_T_D016", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 615,   "min": -40, "div": 100,  "add": -40, "unit": "celsius" }, "name": "Compressor outlet sensor temperature"}
