@@ -1569,7 +1569,7 @@
   "signals": [
     {"id": "XC60_HIGH_V_SYSTEM_CURRENT", "path": "Engine", "fmt": { "len": 16, "max": 3316, "min": -3236, "div": 10, "add": 40, "sign": true, "unit": "amps" }, "name": "High voltage system current"}
   ]},
-{ "hdr": "D018", "rax": "1F002E80", "pri": "1D", "tst": "01", "fcm1": true, "cmd": {"22": "61BB"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021], "from": 2023 },
+{ "hdr": "D018", "rax": "1F002E80", "pri": "1D", "tst": "01", "fcm1": true, "cmd": {"22": "61BB"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2023, 2024, 2025], "from": 2027 },
   "signals": [
     {"id": "XC60_ODO_18", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer"}
   ]},
